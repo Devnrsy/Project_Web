@@ -1,0 +1,106 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f5f0;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.container {
+  width: 420px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #6b4226;
+  margin-bottom: 20px;
+}
+
+.input-row {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.add-btn {
+  background: #6b4226;
+  color: white;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.add-btn:hover {
+  background: #8c5a38;
+}
+
+.coffee-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3ede6;
+  padding: 12px 15px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.coffee-item:hover {
+  transform: scale(1.02);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+
+.coffee-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.coffee-name.favorite {
+  color: #e67e22;
+  font-weight: bold;
+}
+
+.coffee-price {
+  font-size: 13px;
+  color: #6b4226;
+  font-weight: bold;
+}
+
+.coffee-item button {
+  font-size: 12px;
+  padding: 6px 10px;
+  margin-left: 5px;
+  border-radius: 6px;
+  transition: transform 0.2s;
+}
+
+.coffee-item button:hover {
+  transform: scale(1.1);
+}
+
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.fav-btn {
+  background: #f1c40f;
+}
